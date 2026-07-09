@@ -1,74 +1,64 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🎯 Gacha Daily Tasks
 
-Currently, two official plugins are available:
+**A gamified daily to-do app — finish your tasks, earn the rewards. Built with React + TypeScript, packaged as a desktop app with Electron.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-fast-646CFF?logo=vite&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-desktop-47848F?logo=electron&logoColor=white)
 
-## React Compiler
+</div>
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Overview
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+A daily-task tracker with a **gacha twist** — completing your tasks is turned into a rewarding little game loop. Built as a modern React + TypeScript + Vite app that also ships as a cross-platform **desktop app** via Electron.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## ✨ Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- ✅ **Daily task tracking** with a satisfying completion loop.
+- 🎁 **Gacha-style reward mechanic** to keep you motivated.
+- 🖥️ **Runs in the browser or as a desktop app** (Electron).
+- ⚡ **Vite + HMR** for a fast dev experience.
+- 🧠 **Type-safe** throughout with TypeScript.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
+
+| Area | Tech |
+|------|------|
+| UI | React 19 + TypeScript |
+| Bundler | Vite |
+| Desktop | Electron (electron-builder / electron-packager) |
+
+## 🚀 Getting Started
+
+**Prerequisites:** Node.js
+
+```bash
+git clone https://github.com/haithemharaga/gacha-daily-tasks.git
+cd gacha-daily-tasks
+npm install
+
+npm run dev          # run in the browser (Vite)
+npm run electron     # run as a desktop app (dev)
+npm run electron:build   # build a distributable desktop app
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📁 Project Structure
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
-"# gacha-daily-tasks" 
+gacha-daily-tasks/
+├── src/            # React + TypeScript app
+├── electron/       # Electron main process
+├── public/         # static assets
+└── vite.config.ts
+```
+
+---
+
+<div align="center">
+Built by <a href="https://github.com/haithemharaga">Haithem Haraga</a>
+</div>
